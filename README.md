@@ -14,8 +14,7 @@ Paste a repo URL → IBM Bob reads the entire codebase → you get:
 - **Glossary** — domain terms and technical concepts extracted from the code
 
 ## Live Demo
-
-[onboardiq.vercel.app](https://onboardiq.vercel.app) ← update after Phase 6
+[onboardiq.vercel.app](https://onboardiq.vercel.app)
 
 ## IBM Bob Integration
 
