@@ -1,6 +1,6 @@
 # OnboardIQ — AI-Powered Codebase Onboarding
 
-> Built with IBM Bob at the Lablab.ai × IBM Hackathon 2026
+
 
 ## What It Does
 
